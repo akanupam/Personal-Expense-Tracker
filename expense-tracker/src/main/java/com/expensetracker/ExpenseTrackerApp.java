@@ -105,7 +105,7 @@ public class ExpenseTrackerApp {
         double amount = 0;
         boolean validAmount = false;
         while (!validAmount) {
-            System.out.print("Enter amount: $");
+            System.out.print("Enter amount: Rs.");
             String amountStr = scanner.nextLine();
             if (ValidationUtils.isValidDouble(amountStr)) {
                 amount = Double.parseDouble(amountStr);
@@ -177,7 +177,7 @@ public class ExpenseTrackerApp {
         }
 
         displayExpenses(expenses);
-        System.out.printf("\nTotal Expenses: $%.2f\n\n", expenseService.getTotalExpenses());
+        System.out.printf("\nTotal Expenses: Rs.%.2f\n\n", expenseService.getTotalExpenses());
     }
 
     /**
@@ -217,7 +217,7 @@ public class ExpenseTrackerApp {
         displayExpenses(expenses);
 
         double total = expenses.stream().mapToDouble(Expense::getAmount).sum();
-        System.out.printf("\nTotal for category '%s': $%.2f\n\n", category, total);
+        System.out.printf("\nTotal for category '%s': Rs.%.2f\n\n", category, total);
     }
 
     /**
@@ -265,7 +265,7 @@ public class ExpenseTrackerApp {
         displayExpenses(expenses);
 
         double total = expenses.stream().mapToDouble(Expense::getAmount).sum();
-        System.out.printf("\nTotal for date range: $%.2f\n\n", total);
+        System.out.printf("\nTotal for date range: Rs.%.2f\n\n", total);
     }
 
     /**
@@ -303,10 +303,10 @@ public class ExpenseTrackerApp {
         summary.entrySet().stream()
                 .filter(entry -> !entry.getKey().equals("TOTAL"))
                 .sorted(Map.Entry.<String, Double>comparingByValue().reversed())
-                .forEach(entry -> System.out.printf("  %-20s : $%10.2f\n", entry.getKey(), entry.getValue()));
+                .forEach(entry -> System.out.printf("  %-20s : Rs.%10.2f\n", entry.getKey(), entry.getValue()));
 
         System.out.println("----------------------------------------------");
-        System.out.printf("  %-20s : $%10.2f\n", "TOTAL", summary.get("TOTAL"));
+        System.out.printf("  %-20s : Rs.%10.2f\n", "TOTAL", summary.get("TOTAL"));
         System.out.println("==============================================\n");
     }
 
@@ -321,7 +321,7 @@ public class ExpenseTrackerApp {
         System.out.println("--------------------------------------------------------------------------------------------------------------");
         
         for (Expense expense : expenses) {
-            System.out.printf("%-7d | %-12s | %-18s | $%-11.2f | %s\n",
+            System.out.printf("%-7d | %-12s | %-18s | Rs.%-11.2f | %s\n",
                     expense.getId(),
                     expense.getDate(),
                     expense.getCategory(),

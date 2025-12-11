@@ -95,7 +95,7 @@ public class Expense {
 
     @Override
     public String toString() {
-        return String.format("ID: %-5d | Date: %s | Category: %-15s | Amount: $%-8.2f | Description: %s",
+        return String.format("ID: %-5d | Date: %s | Category: %-15s | Amount: Rs.%-8.2f | Description: %s",
                 id, date, category, amount, description);
     }
 }

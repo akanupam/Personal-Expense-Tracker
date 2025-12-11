@@ -107,32 +107,32 @@ Enter your choice (1-6): 1
 
 === ADD NEW EXPENSE ===
 
-Enter amount: $50.75
+Enter amount: Rs.50.75
 Enter category (e.g., Food, Transport, Entertainment): Food
 Enter date (yyyy-MM-dd) or press Enter for today: 2025-12-01
 Enter description: Grocery shopping at Walmart
 
 ✓ Expense added successfully!
-ID: 1     | Date: 2025-12-01 | Category: Food            | Amount: $50.75    | Description: Grocery shopping at Walmart
+ID: 1     | Date: 2025-12-01 | Category: Food            | Amount: Rs.50.75    | Description: Grocery shopping at Walmart
 ```
 
 ### Adding Multiple Expenses
 
 ```
 1. Add Expense → Enter details:
-   - Amount: $25.00
+   - Amount: Rs.25.00
    - Category: Transport
    - Date: 2025-12-02
    - Description: Uber to office
 
 2. Add Expense → Enter details:
-   - Amount: $15.50
+   - Amount: Rs.15.50
    - Category: Food
    - Date: 2025-12-03
    - Description: Lunch at cafe
 
 3. Add Expense → Enter details:
-   - Amount: $60.00
+   - Amount: Rs.60.00
    - Category: Entertainment
    - Date: 2025-12-05
    - Description: Movie tickets
@@ -146,13 +146,13 @@ ID: 1     | Date: 2025-12-01 | Category: Food            | Amount: $50.75    | D
 --------------------------------------------------------------------------------------------------------------
 ID      | Date         | Category           | Amount       | Description
 --------------------------------------------------------------------------------------------------------------
-1       | 2025-12-01   | Food               | $50.75       | Grocery shopping at Walmart
-2       | 2025-12-02   | Transport          | $25.00       | Uber to office
-3       | 2025-12-03   | Food               | $15.50       | Lunch at cafe
-4       | 2025-12-05   | Entertainment      | $60.00       | Movie tickets
+1       | 2025-12-01   | Food               | Rs.50.75       | Grocery shopping at Walmart
+2       | 2025-12-02   | Transport          | Rs.25.00       | Uber to office
+3       | 2025-12-03   | Food               | Rs.15.50       | Lunch at cafe
+4       | 2025-12-05   | Entertainment      | Rs.60.00       | Movie tickets
 --------------------------------------------------------------------------------------------------------------
 
-Total Expenses: $151.25
+Total Expenses: Rs.151.25
 ```
 
 ### Filtering by Category
@@ -172,11 +172,11 @@ Expenses in category 'Food':
 --------------------------------------------------------------------------------------------------------------
 ID      | Date         | Category           | Amount       | Description
 --------------------------------------------------------------------------------------------------------------
-1       | 2025-12-01   | Food               | $50.75       | Grocery shopping at Walmart
-3       | 2025-12-03   | Food               | $15.50       | Lunch at cafe
+1       | 2025-12-01   | Food               | Rs.50.75       | Grocery shopping at Walmart
+3       | 2025-12-03   | Food               | Rs.15.50       | Lunch at cafe
 --------------------------------------------------------------------------------------------------------------
 
-Total for category 'Food': $66.25
+Total for category 'Food': Rs.66.25
 ```
 
 ### Monthly Summary
@@ -191,11 +191,11 @@ Summary for DECEMBER 2025
 ==============================================
 
 Category-wise Breakdown:
-  Food                 :     $66.25
-  Entertainment        :     $60.00
-  Transport            :     $25.00
+  Food                 :     Rs.66.25
+  Entertainment        :     Rs.60.00
+  Transport            :     Rs.25.00
 ----------------------------------------------
-  TOTAL                :    $151.25
+  TOTAL                :    Rs.151.25
 ==============================================
 ```
 
