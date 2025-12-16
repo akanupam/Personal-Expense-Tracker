@@ -27,7 +27,7 @@ public class ExpenseTrackerApp {
         expenseService = new ExpenseService(repository);
 
         System.out.println("==============================================");
-        System.out.println("   PERSONAL EXPENSE TRACKER");
+        System.out.println("   PERSONAL EXPENSE TRACKER APP");
         System.out.println("==============================================\n");
 
         boolean running = true;
